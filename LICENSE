@@ -1,8 +1,26 @@
-ARR Licence
+# NOTICE
 
-Copyright (c) 2026 TouchFoo
-This project is just a manual and a dev-kit for modders and devs who are intrested in modding / understanding swordigo.
-The term "Swordigo" is a registed TouchFoo stock. We hereby use these resources only for preservation & educational purposes,
-We dont make any money in / or with this project, This is a non commericial framework.
+Copyright (c) TouchFoo.
+All rights to Swordigo, its assets, trademarks, and original source
+material belong to TouchFoo.
 
-Contact the registered email adresses if you have concerns over removal / or any action against this project.
+This repository is an unofficial, non-commercial project created for:
+
+- Preservation
+- Research
+- Education
+- Modding
+- Interoperability
+- Reverse-engineering studies
+
+This project is not affiliated with, endorsed by, or sponsored by TouchFoo.
+
+No revenue is generated from this repository or its contents.
+
+The decompiled material is provided solely as a reference framework for
+understanding engine behavior, compatibility, and mod development.
+
+All original copyrights remain with their respective owners.
+
+If you are a rights holder and have concerns regarding any content,
+please contact the maintainers and we will cooperate in good faith.
